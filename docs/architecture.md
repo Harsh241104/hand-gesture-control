@@ -27,6 +27,8 @@ hand gesture/
 │   └── test_mouse_controller.py
 ├── .editorconfig
 ├── .gitignore
+├── CONTRIBUTING.md
+├── LICENSE
 ├── pyproject.toml
 └── README.md
 ```

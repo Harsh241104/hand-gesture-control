@@ -81,6 +81,8 @@ python -m unittest discover -s tests
 
 The project uses a `src/` layout and setuptools metadata in `pyproject.toml`. CI runs the tests and Ruff checks on Windows with Python 3.13 for pushes and pull requests to `main`. See [docs/architecture.md](docs/architecture.md) for module responsibilities and runtime flow.
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and contribution guidelines. This project is licensed under the [MIT License](LICENSE).
+
 ## Troubleshooting
 
 - **No camera image:** Check operating-system camera permissions and close other apps using the webcam.
