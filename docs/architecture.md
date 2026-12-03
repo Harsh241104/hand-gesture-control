@@ -6,6 +6,9 @@ The application is a small desktop program organized as a Python package. Each m
 
 ```text
 hand gesture/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
 ├── docs/
 │   ├── images/
 │   │   ├── control-flow.svg
@@ -20,7 +23,9 @@ hand gesture/
 │       ├── gestures.py
 │       └── mouse_controller.py
 ├── tests/
-│   └── test_gestures.py
+│   ├── test_gestures.py
+│   └── test_mouse_controller.py
+├── .editorconfig
 ├── .gitignore
 ├── pyproject.toml
 └── README.md
@@ -35,6 +40,8 @@ hand gesture/
 - **`__main__.py`** supports `python -m hand_gesture_control`.
 - **`pyproject.toml`** defines package metadata, runtime and development dependencies, and the installed `hand-gesture-control` command.
 - **`tests/`** verifies gesture classification without requiring a webcam or generating mouse input.
+- **`.github/workflows/ci.yml`** runs tests, lint, and formatting checks for pushes and pull requests.
+- **`.editorconfig`** keeps whitespace and newline conventions consistent across editors.
 
 ## Runtime flow
 
@@ -64,6 +71,7 @@ The finger-state vector is ordered thumb, index, middle, ring, pinky; `1` means 
 | Other poses or fewer than 21 landmarks | No action |
 
 These are geometric heuristics, not a trained gesture-recognition model.
+The thumb-up check is based on horizontal landmark positions; the documented poses assume the palm faces the camera with the thumb on the right side of the image.
 
 ## Runtime constraints
 
