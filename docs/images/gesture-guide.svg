@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500" role="img" aria-labelledby="title description">
+  <title id="title">Hand gesture guide</title>
+  <desc id="description">Five cards show finger poses for pointer movement, left click, right click, double click, and dragging.</desc>
+  <rect width="1000" height="500" rx="28" fill="#101827"/>
+  <text x="54" y="64" fill="#f3f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">Gesture guide</text>
+  <text x="54" y="96" fill="#aab8ca" font-family="Segoe UI, Arial, sans-serif" font-size="16">Filled dots indicate extended fingers: thumb, index, middle, ring, pinky.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(48 128)">
+      <rect width="284" height="148" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="22" y="37" fill="#f3f6fc" font-size="20" font-weight="700">Move</text>
+      <text x="22" y="65" fill="#afbdd0" font-size="14">Index up, or thumb + index apart</text>
+      <g transform="translate(28 103)">
+        <circle cx="0" cy="0" r="10" fill="#36465c"/><circle cx="40" cy="0" r="10" fill="#64d8bd"/>
+        <circle cx="80" cy="0" r="10" fill="#36465c"/><circle cx="120" cy="0" r="10" fill="#36465c"/>
+        <circle cx="160" cy="0" r="10" fill="#36465c"/>
+      </g>
+    </g>
+    <g transform="translate(358 128)">
+      <rect width="284" height="148" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="22" y="37" fill="#f3f6fc" font-size="20" font-weight="700">Left-click</text>
+      <text x="22" y="65" fill="#afbdd0" font-size="14">Thumb + index; bring tips close</text>
+      <g transform="translate(28 103)">
+        <circle cx="0" cy="0" r="10" fill="#64d8bd"/><circle cx="40" cy="0" r="10" fill="#64d8bd"/>
+        <circle cx="80" cy="0" r="10" fill="#36465c"/><circle cx="120" cy="0" r="10" fill="#36465c"/>
+        <circle cx="160" cy="0" r="10" fill="#36465c"/>
+      </g>
+    </g>
+    <g transform="translate(668 128)">
+      <rect width="284" height="148" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="22" y="37" fill="#f3f6fc" font-size="20" font-weight="700">Right-click</text>
+      <text x="22" y="65" fill="#afbdd0" font-size="14">Thumb + middle; bring tips close</text>
+      <g transform="translate(28 103)">
+        <circle cx="0" cy="0" r="10" fill="#64d8bd"/><circle cx="40" cy="0" r="10" fill="#36465c"/>
+        <circle cx="80" cy="0" r="10" fill="#64d8bd"/><circle cx="120" cy="0" r="10" fill="#36465c"/>
+        <circle cx="160" cy="0" r="10" fill="#36465c"/>
+      </g>
+    </g>
+    <g transform="translate(203 302)">
+      <rect width="284" height="148" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="22" y="37" fill="#f3f6fc" font-size="20" font-weight="700">Double-click</text>
+      <text x="22" y="65" fill="#afbdd0" font-size="14">Thumb + index + middle up</text>
+      <g transform="translate(28 103)">
+        <circle cx="0" cy="0" r="10" fill="#64d8bd"/><circle cx="40" cy="0" r="10" fill="#64d8bd"/>
+        <circle cx="80" cy="0" r="10" fill="#64d8bd"/><circle cx="120" cy="0" r="10" fill="#36465c"/>
+        <circle cx="160" cy="0" r="10" fill="#36465c"/>
+      </g>
+    </g>
+    <g transform="translate(513 302)">
+      <rect width="284" height="148" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="22" y="37" fill="#f3f6fc" font-size="20" font-weight="700">Drag</text>
+      <text x="22" y="65" fill="#afbdd0" font-size="14">Thumb + first three fingers up</text>
+      <g transform="translate(28 103)">
+        <circle cx="0" cy="0" r="10" fill="#64d8bd"/><circle cx="40" cy="0" r="10" fill="#64d8bd"/>
+        <circle cx="80" cy="0" r="10" fill="#64d8bd"/><circle cx="120" cy="0" r="10" fill="#64d8bd"/>
+        <circle cx="160" cy="0" r="10" fill="#36465c"/>
+      </g>
+    </g>
+  </g>
+</svg>

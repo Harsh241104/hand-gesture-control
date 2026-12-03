@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title description">
+  <title id="title">Hand gesture control flow</title>
+  <desc id="description">A webcam image is processed by MediaPipe, gestures are recognized, and the matching mouse action is sent to the desktop.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#64d8bd"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="300" rx="28" fill="#101827"/>
+  <text x="50" y="62" fill="#f3f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">From camera to mouse action</text>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(48 112)">
+      <rect width="190" height="112" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="95" y="47" fill="#64d8bd" font-size="18" font-weight="700">1. Webcam</text>
+      <text x="95" y="77" fill="#afbdd0" font-size="14">Captures your hand</text>
+    </g>
+    <path d="M250 168 H290" stroke="#64d8bd" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(305 112)">
+      <rect width="190" height="112" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="95" y="47" fill="#64d8bd" font-size="18" font-weight="700">2. MediaPipe</text>
+      <text x="95" y="77" fill="#afbdd0" font-size="14">Finds hand landmarks</text>
+    </g>
+    <path d="M507 168 H547" stroke="#64d8bd" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(562 112)">
+      <rect width="190" height="112" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="95" y="47" fill="#64d8bd" font-size="18" font-weight="700">3. Gesture</text>
+      <text x="95" y="77" fill="#afbdd0" font-size="14">Maps pose to action</text>
+    </g>
+    <path d="M764 168 H804" stroke="#64d8bd" stroke-width="3" marker-end="url(#arrow)"/>
+    <g transform="translate(819 112)">
+      <rect width="145" height="112" rx="18" fill="#1c293b" stroke="#33445b"/>
+      <text x="72" y="47" fill="#64d8bd" font-size="18" font-weight="700">4. Mouse</text>
+      <text x="72" y="77" fill="#afbdd0" font-size="14">Moves / clicks</text>
+    </g>
+  </g>
+</svg>
